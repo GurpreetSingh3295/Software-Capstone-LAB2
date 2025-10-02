@@ -1,0 +1,19 @@
+# Ignore Visual Studio temporary files
+.vs/
+bin/
+obj/
+*.user
+*.suo
+
+# Build output
+*.dll
+*.exe
+*.db
+
+# Logs
+*.log
+
+# Secrets
+appsettings.Development.json
+appsettings.*.json
+secrets.json
